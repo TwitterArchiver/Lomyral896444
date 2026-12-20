@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2065149033379971072",
+    "conversation_id": "2118008854537703532",
+    "created_at": "2026-11-04T15:53:56.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T16:53:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118008854537703532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1583434403875024898",
+          "start": 3,
+          "username": "ShirokuGchan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118008854537703532",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 60
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117807984588046407",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ShirokuGchan: 在床上做过最剧烈的运动是换被套"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065149033379971072",
+        "conversation_id": "2118008854537703532",
+        "created_at": "2026-11-04T15:53:56.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T16:53:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118008854537703532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1583434403875024898",
+              "start": 3,
+              "username": "ShirokuGchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118008854537703532",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 60
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117807984588046407",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ShirokuGchan: 在床上做过最剧烈的运动是换被套"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1583434403875024898",
+        "conversation_id": "2117807984588046407",
+        "created_at": "2026-11-04T02:35:45.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:35:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117807984588046407"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117807984588046407",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 24878,
+          "like_count": 941,
+          "quote_count": 18,
+          "reply_count": 41,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "在床上做过最剧烈的运动是换被套"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T19:09:32.000Z",
+        "description": "enby，he/they(他/ta)|INTP/重抑中焦\n最爱的骚b❤️：@TheB17w153|申必内容：@Zukawbit\n碎碎念推，不吸毒|这里是四号机，互关寻回中，下面是匿名提问箱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 37,
+                "username": "TheB17w153"
+              },
+              {
+                "end": 63,
+                "start": 54,
+                "username": "Zukawbit"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "peing.net/zh-TW/lomyral",
+                "end": 23,
+                "expanded_url": "https://peing.net/zh-TW/lomyral",
+                "start": 0,
+                "url": "https://t.co/WpWmwWAsHM"
+              }
+            ]
+          }
+        },
+        "id": "2065149033379971072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118008854537703532",
+        "name": "Lomyral 4.0",
+        "pinned_tweet_id": "2070796191520952604",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065149033379971072/1781340520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065150134065954816/FdqO6LUP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 820,
+          "following_count": 508,
+          "like_count": 6333,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 1312
+        },
+        "url": "https://t.co/WpWmwWAsHM",
+        "username": "Lomyral896444",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-21T12:26:03.000Z",
+        "description": "Base@HKG｜是小狗｜普通話/粵語/English｜🚄 🚇 ✈️ 🎾｜偶尔有些废话｜👟兼职鞋袜博主｜❗️请勿把内容转发到其他平台｜😋有一个港澳吃饭频道👀https://t.co/V4yPHTkJRl",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/shirokumeals",
+                "end": 101,
+                "expanded_url": "https://t.me/shirokumeals",
+                "start": 78,
+                "url": "https://t.co/V4yPHTkJRl"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/shirokulatte",
+                "end": 23,
+                "expanded_url": "http://t.me/shirokulatte",
+                "start": 0,
+                "url": "https://t.co/4XLjo8g8WF"
+              }
+            ]
+          }
+        },
+        "id": "1583434403875024898",
+        "is_identity_verified": false,
+        "location": "Hong Kong / Zhejiang China",
+        "most_recent_tweet_id": "2117990090979033345",
+        "name": "Shiroku 🔜 上海",
+        "pinned_tweet_id": "2098656403145789912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1583434403875024898/1770313235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100031751297159168/ztGqyVt1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4302,
+          "following_count": 1012,
+          "like_count": 19675,
+          "listed_count": 11,
+          "media_count": 542,
+          "tweet_count": 4695
+        },
+        "url": "https://t.co/4XLjo8g8WF",
+        "username": "ShirokuGchan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

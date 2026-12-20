@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2065149033379971072",
+    "conversation_id": "2117623261437853989",
+    "created_at": "2026-11-03T14:21:43.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T15:21:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117623261437853989"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hellyyyz/statu…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/hellyyyz/status/2112018016493776935",
+          "start": 2,
+          "url": "https://t.co/OtMjJSM1KQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117623261437853989",
+    "lang": "qst",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112018016493776935",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "： https://t.co/OtMjJSM1KQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2438,
+        "height": 540,
+        "media_key": "13_2107482837653839872",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107482837653839872/img/uf2b9mIR465KsSZF.jpg",
+        "public_metrics": {
+          "view_count": 19451529
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107482837653839872/vid/avc1/320x320/4YGlRAfEjduoRCFp.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107482837653839872/vid/avc1/540x540/uOgNpnhVvMYd7kTL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107482837653839872/pl/t10d_a1GIvlFR6my.m3u8"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065149033379971072",
+        "conversation_id": "2117623261437853989",
+        "created_at": "2026-11-03T14:21:43.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:21:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117623261437853989"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hellyyyz/statu…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/hellyyyz/status/2112018016493776935",
+              "start": 2,
+              "url": "https://t.co/OtMjJSM1KQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117623261437853989",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112018016493776935",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "： https://t.co/OtMjJSM1KQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107482837653839872"
+          ],
+          "media_source_tweet_id": [
+            "2107482882897772710"
+          ]
+        },
+        "author_id": "1903971826390401024",
+        "conversation_id": "2112018016493776935",
+        "created_at": "2026-10-19T03:08:29.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:08:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112018016493776935"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CirS16Zqvu",
+              "end": 112,
+              "expanded_url": "https://x.com/_zyvelle/status/2107482882897772710/video/1",
+              "media_key": "13_2107482837653839872",
+              "start": 89,
+              "url": "https://t.co/CirS16Zqvu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112018016493776935",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2107482837653839872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2508,
+          "impression_count": 347262,
+          "like_count": 26367,
+          "quote_count": 273,
+          "reply_count": 99,
+          "retweet_count": 3912
+        },
+        "reply_settings": "everyone",
+        "text": "ei amor.. não conversamos tanto hoje.. você ainda me ama?.. tipo.. me suporta e tals?..\n https://t.co/CirS16Zqvu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T19:09:32.000Z",
+        "description": "enby，he/they(他/ta)|INTP/重抑中焦\n最爱的骚b❤️：@TheB17w153|申必内容：@Zukawbit\n碎碎念推，不吸毒|这里是四号机，互关寻回中，下面是匿名提问箱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 37,
+                "username": "TheB17w153"
+              },
+              {
+                "end": 63,
+                "start": 54,
+                "username": "Zukawbit"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "peing.net/zh-TW/lomyral",
+                "end": 23,
+                "expanded_url": "https://peing.net/zh-TW/lomyral",
+                "start": 0,
+                "url": "https://t.co/WpWmwWAsHM"
+              }
+            ]
+          }
+        },
+        "id": "2065149033379971072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117623261437853989",
+        "name": "Lomyral 4.0",
+        "pinned_tweet_id": "2070796191520952604",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065149033379971072/1781340520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065150134065954816/FdqO6LUP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 821,
+          "following_count": 511,
+          "like_count": 6175,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 1307
+        },
+        "url": "https://t.co/WpWmwWAsHM",
+        "username": "Lomyral896444",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-24T00:47:24.000Z",
+        "description": "ei, sem morder",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/hellen.theindl",
+                "end": 23,
+                "expanded_url": "http://instagram.com/hellen.theindl",
+                "start": 0,
+                "url": "https://t.co/qk6aBq5b2D"
+              }
+            ]
+          }
+        },
+        "id": "1903971826390401024",
+        "is_identity_verified": false,
+        "location": "wlw",
+        "most_recent_tweet_id": "2117573988402462819",
+        "name": "𝒽elly",
+        "pinned_tweet_id": "2116569686787920379",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903971826390401024/1793370859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115793265240752128/i4TLNuHO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 263,
+          "like_count": 6508,
+          "listed_count": 0,
+          "media_count": 1456,
+          "tweet_count": 5830
+        },
+        "url": "https://t.co/qk6aBq5b2D",
+        "username": "hellyyyz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
